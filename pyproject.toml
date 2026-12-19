@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subnetpulse"
+version = "0.1.0"
+description = "Offline Bittensor subnet economics projector and deregistration-risk scorer"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+subnetpulse = "subnetpulse.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["subnetpulse*"]
